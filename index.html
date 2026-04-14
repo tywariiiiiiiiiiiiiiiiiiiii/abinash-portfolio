@@ -4,109 +4,264 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abinash Tiwari — Entrepreneur & Lifestyle</title>
-  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            'inter': ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primary: '#6366f1',
+            secondary: '#8b5cf6',
+          },
+          animation: {
+            'float': 'float 4s ease-in-out infinite',
+            'morph': 'morph 8s ease-in-out infinite',
+            'fade-in': 'fadeIn 0.4s ease',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-16px)' },
+            },
+            morph: {
+              '0%, 100%': { borderRadius: '60% 40% 70% 30% / 50% 60% 40% 50%' },
+              '50%': { borderRadius: '30% 70% 40% 60% / 60% 40% 60% 40%' },
+            },
+            fadeIn: {
+              from: { opacity: '0', transform: 'translateY(6px)' },
+              to: { opacity: '1', transform: 'translateY(0)' },
+            },
+          },
+        }
+      }
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    html { scroll-behavior: smooth; }
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #f1f1f1; }
+    ::-webkit-scrollbar-thumb { background: #6366f1; border-radius: 3px; }
+    ::selection { background: #6366f1; color: #fff; }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Mobile menu styles */
+    #mobileMenu {
+      transition: right 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* Rounded blob animation */
+    @keyframes morph {
+      0%, 100% { border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%; }
+      50% { border-radius: 30% 70% 40% 60% / 60% 40% 60% 40%; }
+    }
+
+    .rounded-blob {
+      border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+      animation: morph 8s ease-in-out infinite;
+    }
+
+    /* Custom gradient text */
+    .gradient-text {
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  </style>
 </head>
-<body>
+<body class="font-inter bg-white text-gray-900 leading-relaxed overflow-x-hidden">
 
   <!-- ── NAVBAR ── -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="logo">AT<span>.</span></a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#business">Business</a></li>
-        <li><a href="#interests">Interests</a></li>
-        <li><a href="#gallery">Gallery</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="#contact" class="btn-nav">Let's Connect</a></li>
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-xl border-b border-transparent transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="#hero" class="text-xl font-bold text-gray-900">AT<span class="text-primary">.</span></a>
+      <ul class="hidden md:flex items-center space-x-9" id="navLinks">
+        <li><a href="#about" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-secondary after:rounded after:transition-all after:duration-300 hover:after:w-full">About</a></li>
+        <li><a href="#business" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-secondary after:rounded after:transition-all after:duration-300 hover:after:w-full">Business</a></li>
+        <li><a href="#interests" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-secondary after:rounded after:transition-all after:duration-300 hover:after:w-full">Interests</a></li>
+        <li><a href="#gallery" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-secondary after:rounded after:transition-all after:duration-300 hover:after:w-full">Gallery</a></li>
+        <li><a href="#contact" class="text-sm font-medium text-gray-600 hover:text-primary transition-colors duration-300 relative after:content-[''] after:absolute after:bottom-[-3px] after:left-0 after:w-0 after:h-0.5 after:bg-gradient-to-r after:from-primary after:to-secondary after:rounded after:transition-all after:duration-300 hover:after:w-full">Contact</a></li>
+        <li><a href="#contact" class="bg-gradient-to-r from-primary to-secondary text-white px-6 py-2 rounded-full font-semibold text-sm hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">Let's Connect</a></li>
       </ul>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
+      <button class="md:hidden flex flex-col space-y-1.5 p-1" id="hamburger" aria-label="Toggle menu">
+        <span class="block w-6 h-0.5 bg-gray-900 rounded transition-all duration-300"></span>
+        <span class="block w-6 h-0.5 bg-gray-900 rounded transition-all duration-300"></span>
+        <span class="block w-6 h-0.5 bg-gray-900 rounded transition-all duration-300"></span>
       </button>
+      <!-- Mobile Menu -->
+      <div class="md:hidden fixed top-0 right-[-100%] w-3/4 max-w-[300px] h-screen bg-white flex flex-col justify-center gap-8 px-10 shadow-2xl transition-all duration-300 z-50" id="mobileMenu">
+        <a href="#about" class="text-lg font-medium text-gray-900 hover:text-primary transition-colors duration-300">About</a>
+        <a href="#business" class="text-lg font-medium text-gray-900 hover:text-primary transition-colors duration-300">Business</a>
+        <a href="#interests" class="text-lg font-medium text-gray-900 hover:text-primary transition-colors duration-300">Interests</a>
+        <a href="#gallery" class="text-lg font-medium text-gray-900 hover:text-primary transition-colors duration-300">Gallery</a>
+        <a href="#contact" class="text-lg font-medium text-gray-900 hover:text-primary transition-colors duration-300">Contact</a>
+        <a href="#contact" class="bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-full font-semibold text-center hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300">Let's Connect</a>
+      </div>
     </div>
   </nav>
 
   <!-- ── HERO ── -->
-  <section id="hero">
-    <div class="hero-content">
-      <div class="hero-badge"><i class="fas fa-droplet"></i> Water · Business · Life</div>
-      <h1>Abinash<br /><span>Tiwari</span></h1>
-      <p class="hero-sub">Entrepreneur & Managing Director of <strong>Baundeshwor Private Limited</strong> — delivering clean water across Kathmandu, one drop at a time.</p>
-      <div class="hero-btns">
-        <a href="#business" class="btn-primary"><i class="fas fa-building"></i> Our Business</a>
-        <a href="#contact" class="btn-outline">Get In Touch</a>
+  <section id="hero" class="min-h-screen flex items-center justify-between gap-15 pt-32 pb-20 px-5 max-w-7xl mx-auto">
+    <div class="flex-1 max-w-lg reveal">
+      <div class="inline-flex items-center gap-2 bg-gradient-to-r from-primary/10 to-secondary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full mb-4">
+        <i class="fas fa-droplet"></i>
+        <span>Water · Business · Life</span>
       </div>
-      <div class="hero-socials">
-        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+      <h1 class="text-4xl md:text-6xl font-bold mb-5 leading-tight">
+        Abinash<br />
+        <span class="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">Tiwari</span>
+      </h1>
+      <p class="text-lg text-gray-600 mb-9 max-w-md">
+        Entrepreneur & Managing Director of <strong class="text-gray-900">Baundeshwor Private Limited</strong> — delivering clean water across Kathmandu, one drop at a time.
+      </p>
+      <div class="flex flex-wrap gap-4 mb-10">
+        <a href="#business" class="inline-flex items-center gap-2 bg-gradient-to-r from-primary to-secondary text-white px-7 py-3 rounded-full font-semibold text-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+          <i class="fas fa-building"></i>
+          Our Business
+        </a>
+        <a href="#contact" class="inline-flex items-center gap-2 border-2 border-primary text-primary px-7 py-3 rounded-full font-semibold text-sm hover:bg-primary hover:text-white hover:-translate-y-1 transition-all duration-300">
+          Get In Touch
+        </a>
+      </div>
+      <div class="flex gap-4">
+        <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Twitter">
+          <i class="fab fa-x-twitter"></i>
+        </a>
       </div>
     </div>
-    <div class="hero-image">
-      <div class="img-ring">
-        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Abinash Tiwari" />
+    <div class="flex-1 flex justify-center items-center relative reveal">
+      <div class="w-80 h-80 rounded-full p-1.5 bg-gradient-to-r from-primary to-secondary relative z-10 animate-float">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Abinash Tiwari" class="w-full h-full rounded-full object-cover border-4 border-white" />
       </div>
-      <div class="blob"></div>
-      <div class="hero-card card-float-1">
-        <i class="fas fa-droplet"></i>
-        <div><strong>Baundeshwor Pvt. Ltd.</strong><span>Water Supplier, KTM</span></div>
+      <div class="absolute w-96 h-96 bg-gradient-to-r from-primary/15 to-secondary/15 rounded-blob animate-morph z-0"></div>
+      <div class="absolute top-20 -left-8 bg-white rounded-xl p-4 shadow-lg border border-gray-100 animate-bounce" style="animation-delay: 0.5s;">
+        <i class="fas fa-droplet text-primary text-xl mb-2"></i>
+        <div>
+          <strong class="text-sm font-semibold text-gray-900">Baundeshwor Pvt. Ltd.</strong>
+          <span class="text-xs text-gray-600 block">Water Supplier, KTM</span>
+        </div>
       </div>
-      <div class="hero-card card-float-2">
-        <i class="fas fa-camera"></i>
-        <div><strong>Photography</strong><span>Capturing Nepal</span></div>
+      <div class="absolute bottom-20 -right-8 bg-white rounded-xl p-4 shadow-lg border border-gray-100 animate-bounce" style="animation-delay: 1s;">
+        <i class="fas fa-camera text-secondary text-xl mb-2"></i>
+        <div>
+          <strong class="text-sm font-semibold text-gray-900">Photography</strong>
+          <span class="text-xs text-gray-600 block">Capturing Nepal</span>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── ABOUT ── -->
-  <section id="about" class="section-alt">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">Who I Am</span>
-        <h2>About Me</h2>
+  <section id="about" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gradient-to-r from-primary/10 to-secondary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full mb-3 uppercase tracking-wider">Who I Am</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900">About Me</h2>
       </div>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>I'm Abinash Tiwari — an entrepreneur, nature lover, and storyteller based in the heart of Kathmandu. I believe that business should serve people, and that's exactly what drives me every day.</p>
-          <p>As the Managing Director of <strong>Baundeshwor Private Limited</strong>, I've built a water supply company that thousands of Kathmandu households and businesses rely on. Clean water isn't just a product — it's a responsibility I take seriously.</p>
-          <p>Beyond the boardroom, you'll find me behind a camera lens, sipping coffee at a hidden café in Thamel, or trekking through the hills surrounding the valley.</p>
-          <div class="about-stats">
-            <div class="stat"><span>5+</span><p>Years in Business</p></div>
-            <div class="stat"><span>1K+</span><p>Clients Served</p></div>
-            <div class="stat"><span>KTM</span><p>Based & Proud</p></div>
+      <div class="grid md:grid-cols-2 gap-16 items-start">
+        <div class="reveal">
+          <p class="text-gray-600 mb-4 leading-relaxed">
+            I'm Abinash Tiwari — an entrepreneur, nature lover, and storyteller based in the heart of Kathmandu. I believe that business should serve people, and that's exactly what drives me every day.
+          </p>
+          <p class="text-gray-600 mb-6 leading-relaxed">
+            As the Managing Director of <strong class="text-gray-900">Baundeshwor Private Limited</strong>, I've built a water supply company that thousands of Kathmandu households and businesses rely on. Clean water isn't just a product — it's a responsibility I take seriously.
+          </p>
+          <p class="text-gray-600 mb-8 leading-relaxed">
+            Beyond the boardroom, you'll find me behind a camera lens, sipping coffee at a hidden café in Thamel, or trekking through the hills surrounding the valley.
+          </p>
+          <div class="flex flex-wrap gap-8 mb-8">
+            <div class="text-center">
+              <span class="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent block">5+</span>
+              <p class="text-sm text-gray-600">Years in Business</p>
+            </div>
+            <div class="text-center">
+              <span class="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent block">1K+</span>
+              <p class="text-sm text-gray-600">Clients Served</p>
+            </div>
+            <div class="text-center">
+              <span class="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent block">KTM</span>
+              <p class="text-sm text-gray-600">Based & Proud</p>
+            </div>
           </div>
-          <a href="#contact" class="btn-primary">Work With Me <i class="fas fa-arrow-right"></i></a>
+          <a href="#contact" class="inline-flex items-center gap-2 bg-gradient-to-r from-primary to-secondary text-white px-6 py-3 rounded-full font-semibold text-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
+            Work With Me
+            <i class="fas fa-arrow-right"></i>
+          </a>
         </div>
-        <div class="about-info">
-          <div class="info-card">
-            <div class="info-row">
-              <div class="info-icon"><i class="fas fa-user"></i></div>
-              <div><span>Full Name</span><p>Abinash Tiwari</p></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div><span>Location</span><p>Kathmandu, Nepal</p></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="fas fa-building"></i></div>
-              <div><span>Company</span><p>Baundeshwor Private Limited</p></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="fas fa-briefcase"></i></div>
-              <div><span>Role</span><p>Managing Director</p></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="fas fa-envelope"></i></div>
-              <div><span>Email</span><p>abinash@baundeshwor.com.np</p></div>
-            </div>
-            <div class="info-row">
-              <div class="info-icon"><i class="fas fa-heart"></i></div>
-              <div><span>Passions</span><p>Photography · Travel · Cafés</p></div>
+        <div class="reveal">
+          <div class="bg-white rounded-2xl p-8 border border-gray-200 shadow-lg">
+            <div class="space-y-6">
+              <div class="flex items-center gap-4 pb-4 border-b border-gray-100">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                  <i class="fas fa-user"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Full Name</span>
+                  <p class="text-sm font-semibold text-gray-900">Abinash Tiwari</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 pb-4 border-b border-gray-100">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Location</span>
+                  <p class="text-sm font-semibold text-gray-900">Kathmandu, Nepal</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 pb-4 border-b border-gray-100">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                  <i class="fas fa-building"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Company</span>
+                  <p class="text-sm font-semibold text-gray-900">Baundeshwor Private Limited</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 pb-4 border-b border-gray-100">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                  <i class="fas fa-briefcase"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Role</span>
+                  <p class="text-sm font-semibold text-gray-900">Managing Director</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4 pb-4 border-b border-gray-100">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                  <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Email</span>
+                  <p class="text-sm font-semibold text-gray-900">abinash@baundeshwor.com.np</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                  <i class="fas fa-heart"></i>
+                </div>
+                <div>
+                  <span class="text-xs text-gray-500 uppercase tracking-wider">Passions</span>
+                  <p class="text-sm font-semibold text-gray-900">Photography · Travel · Cafés</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -115,89 +270,131 @@
   </section>
 
   <!-- ── BUSINESS ── -->
-  <section id="business">
-    <div class="section-header">
-      <span class="section-tag">What We Do</span>
-      <h2>Baundeshwor Private Limited</h2>
-      <p class="section-desc">A trusted name in clean water supply across the Kathmandu Valley — serving homes, offices, restaurants, and institutions since 2019.</p>
-    </div>
+  <section id="business" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gradient-to-r from-primary/10 to-secondary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full mb-3 uppercase tracking-wider">What We Do</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Baundeshwor Private Limited</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">A trusted name in clean water supply across the Kathmandu Valley — serving homes, offices, restaurants, and institutions since 2019.</p>
+      </div>
 
-    <div class="business-hero-card">
-      <div class="biz-logo-wrap">
-        <div class="biz-logo"><i class="fas fa-droplet"></i></div>
-        <div>
-          <h3>Baundeshwor Private Limited</h3>
-          <p>Water Supplier · Kathmandu Valley</p>
+      <div class="bg-gradient-to-r from-primary/5 to-secondary/5 rounded-3xl p-8 md:p-12 mb-16 border border-gray-100">
+        <div class="flex flex-col md:flex-row items-center gap-8">
+          <div class="flex-shrink-0">
+            <div class="w-20 h-20 rounded-2xl bg-gradient-to-r from-primary to-secondary flex items-center justify-center text-white text-3xl">
+              <i class="fas fa-droplet"></i>
+            </div>
+          </div>
+          <div class="flex-1 text-center md:text-left">
+            <h3 class="text-2xl font-bold text-gray-900 mb-2">Baundeshwor Private Limited</h3>
+            <p class="text-gray-600 mb-6">Water Supplier · Kathmandu Valley</p>
+            <p class="text-gray-600 leading-relaxed">We supply purified, mineral, and tanker water to residential complexes, commercial buildings, hotels, and construction sites across Kathmandu. Our commitment is simple — clean water, on time, every time.</p>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-8">
+          <div class="text-center">
+            <i class="fas fa-tint text-primary text-2xl mb-2"></i>
+            <strong class="text-2xl font-bold text-gray-900 block">1,000+</strong>
+            <span class="text-sm text-gray-600">Active Clients</span>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-truck text-secondary text-2xl mb-2"></i>
+            <strong class="text-2xl font-bold text-gray-900 block">Daily</strong>
+            <span class="text-sm text-gray-600">Deliveries</span>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-map-marked-alt text-primary text-2xl mb-2"></i>
+            <strong class="text-2xl font-bold text-gray-900 block">KTM Wide</strong>
+            <span class="text-sm text-gray-600">Coverage</span>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-award text-secondary text-2xl mb-2"></i>
+            <strong class="text-2xl font-bold text-gray-900 block">5+ Yrs</strong>
+            <span class="text-sm text-gray-600">In Operation</span>
+          </div>
         </div>
       </div>
-      <p class="biz-desc">We supply purified, mineral, and tanker water to residential complexes, commercial buildings, hotels, and construction sites across Kathmandu. Our commitment is simple — clean water, on time, every time.</p>
-      <div class="biz-stats">
-        <div class="biz-stat"><i class="fas fa-tint"></i><strong>1,000+</strong><span>Active Clients</span></div>
-        <div class="biz-stat"><i class="fas fa-truck"></i><strong>Daily</strong><span>Deliveries</span></div>
-        <div class="biz-stat"><i class="fas fa-map-marked-alt"></i><strong>KTM Wide</strong><span>Coverage</span></div>
-        <div class="biz-stat"><i class="fas fa-award"></i><strong>5+ Yrs</strong><span>In Operation</span></div>
-      </div>
-    </div>
 
-    <div class="services-grid">
-      <div class="service-card">
-        <div class="service-icon"><i class="fas fa-home"></i></div>
-        <h3>Residential Supply</h3>
-        <p>Regular water delivery to apartments, houses, and housing complexes across Kathmandu with flexible scheduling.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon"><i class="fas fa-building"></i></div>
-        <h3>Commercial Supply</h3>
-        <p>Bulk water solutions for offices, restaurants, hotels, and commercial establishments with priority service.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon"><i class="fas fa-hard-hat"></i></div>
-        <h3>Construction Sites</h3>
-        <p>High-volume tanker water supply for construction projects, ensuring uninterrupted operations.</p>
-      </div>
-      <div class="service-card">
-        <div class="service-icon"><i class="fas fa-flask"></i></div>
-        <h3>Purified Water</h3>
-        <p>Filtered and purified drinking water delivered in sealed containers — safe, clean, and certified.</p>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 reveal">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary text-xl mb-4">
+            <i class="fas fa-home"></i>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Residential Supply</h3>
+          <p class="text-gray-600 leading-relaxed">Regular water delivery to apartments, houses, and housing complexes across Kathmandu with flexible scheduling.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 reveal">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary text-xl mb-4">
+            <i class="fas fa-building"></i>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Commercial Supply</h3>
+          <p class="text-gray-600 leading-relaxed">Bulk water solutions for offices, restaurants, hotels, and commercial establishments with priority service.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 reveal">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary text-xl mb-4">
+            <i class="fas fa-hard-hat"></i>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Construction Sites</h3>
+          <p class="text-gray-600 leading-relaxed">High-volume tanker water supply for construction projects, ensuring uninterrupted operations.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-lg hover:shadow-xl hover:-translate-y-2 transition-all duration-300 reveal">
+          <div class="w-14 h-14 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary text-xl mb-4">
+            <i class="fas fa-flask"></i>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-3">Purified Water</h3>
+          <p class="text-gray-600 leading-relaxed">Filtered and purified drinking water delivered in sealed containers — safe, clean, and certified.</p>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── INTERESTS ── -->
-  <section id="interests" class="section-alt">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">Beyond Business</span>
-        <h2>What I Love</h2>
-        <p class="section-desc">Life is more than spreadsheets and supply chains. Here's what keeps me inspired.</p>
+  <section id="interests" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gradient-to-r from-primary/10 to-secondary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full mb-3 uppercase tracking-wider">Beyond Business</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">What I Love</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Life is more than spreadsheets and supply chains. Here's what keeps me inspired.</p>
       </div>
-      <div class="interests-grid">
-        <div class="interest-card interest-photo">
-          <div class="interest-overlay">
-            <div class="interest-icon"><i class="fas fa-camera"></i></div>
-            <h3>Photography</h3>
-            <p>Capturing the raw beauty of Nepal — from misty mountain mornings to the golden light of Kathmandu's ancient temples and busy streets.</p>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-blue-500 to-purple-600 h-80 reveal">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-all duration-300"></div>
+          <div class="absolute inset-0 flex flex-col justify-end p-8 text-white">
+            <div class="w-12 h-12 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-2xl mb-4">
+              <i class="fas fa-camera"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Photography</h3>
+            <p class="text-white/90 leading-relaxed">Capturing the raw beauty of Nepal — from misty mountain mornings to the golden light of Kathmandu's ancient temples and busy streets.</p>
           </div>
         </div>
-        <div class="interest-card interest-travel">
-          <div class="interest-overlay">
-            <div class="interest-icon"><i class="fas fa-mountain"></i></div>
-            <h3>Travelling</h3>
-            <p>Exploring Nepal's hidden trails, remote villages, and breathtaking landscapes. Every journey is a new story waiting to be told.</p>
+        <div class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-green-500 to-teal-600 h-80 reveal">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-all duration-300"></div>
+          <div class="absolute inset-0 flex flex-col justify-end p-8 text-white">
+            <div class="w-12 h-12 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-2xl mb-4">
+              <i class="fas fa-mountain"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Travelling</h3>
+            <p class="text-white/90 leading-relaxed">Exploring Nepal's hidden trails, remote villages, and breathtaking landscapes. Every journey is a new story waiting to be told.</p>
           </div>
         </div>
-        <div class="interest-card interest-cafe">
-          <div class="interest-overlay">
-            <div class="interest-icon"><i class="fas fa-mug-hot"></i></div>
-            <h3>Café Culture</h3>
-            <p>Discovering Kathmandu's thriving café scene — from cozy corners in Thamel to rooftop spots with Himalayan views and great coffee.</p>
+        <div class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-orange-500 to-red-600 h-80 reveal">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-all duration-300"></div>
+          <div class="absolute inset-0 flex flex-col justify-end p-8 text-white">
+            <div class="w-12 h-12 rounded-xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-2xl mb-4">
+              <i class="fas fa-mug-hot"></i>
+            </div>
+            <h3 class="text-2xl font-bold mb-2">Café Culture</h3>
+            <p class="text-white/90 leading-relaxed">Discovering Kathmandu's thriving café scene — from cozy corners in Thamel to rooftop spots with Himalayan views and great coffee.</p>
           </div>
         </div>
-        <div class="interest-card interest-nature">
-          <div class="interest-overlay">
-            <div class="interest-icon"><i class="fas fa-leaf"></i></div>
-            <h3>Natural Beauty</h3>
-            <p>Finding peace in Nepal's forests, rivers, and valleys. Nature is the best reset — and Nepal has it in abundance.</p>
+        <div class="group relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-500 to-cyan-600 h-80 md:col-span-3 reveal">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/30 transition-all duration-300"></div>
+          <div class="absolute inset-0 flex flex-col justify-center items-center text-center p-8 text-white">
+            <div class="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center text-3xl mb-6">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h3 class="text-3xl font-bold mb-4">Natural Beauty</h3>
+            <p class="text-white/90 text-lg leading-relaxed max-w-2xl">Finding peace in Nepal's forests, rivers, and valleys. Nature is the best reset — and Nepal has it in abundance.</p>
           </div>
         </div>
       </div>
@@ -205,150 +402,240 @@
   </section>
 
   <!-- ── GALLERY ── -->
-  <section id="gallery">
-    <div class="section-header">
-      <span class="section-tag">Through My Lens</span>
-      <h2>Photo Gallery</h2>
-      <p class="section-desc">A glimpse into the world as I see it — Nepal's beauty, one frame at a time.</p>
-    </div>
-    <div class="gallery-grid">
-      <div class="gallery-item g-tall" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80')">
-        <div class="gallery-overlay"><span><i class="fas fa-mountain"></i> Himalayan View</span></div>
+  <section id="gallery" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gradient-to-r from-primary/10 to-secondary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full mb-3 uppercase tracking-wider">Through My Lens</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Photo Gallery</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">A glimpse into the world as I see it — Nepal's beauty, one frame at a time.</p>
       </div>
-      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80')">
-        <div class="gallery-overlay"><span><i class="fas fa-mug-hot"></i> Morning Coffee</span></div>
-      </div>
-      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=600&q=80')">
-        <div class="gallery-overlay"><span><i class="fas fa-camera"></i> Street Life, KTM</span></div>
-      </div>
-      <div class="gallery-item g-wide" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80')">
-        <div class="gallery-overlay"><span><i class="fas fa-leaf"></i> Valley Trails</span></div>
-      </div>
-      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80')">
-        <div class="gallery-overlay"><span><i class="fas fa-sun"></i> Golden Hour</span></div>
-      </div>
-      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=600&q=80')">
-        <div class="gallery-overlay"><span><i class="fas fa-map-marker-alt"></i> Hidden Café</span></div>
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 auto-rows-[200px] md:auto-rows-[250px]">
+        <div class="relative overflow-hidden rounded-2xl bg-cover bg-center group cursor-pointer md:row-span-2 reveal" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80')">
+          <div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300 flex items-end p-6">
+            <span class="text-white font-medium">
+              <i class="fas fa-mountain mr-2"></i>
+              Himalayan View
+            </span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden rounded-2xl bg-cover bg-center group cursor-pointer reveal" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80')">
+          <div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300 flex items-end p-6">
+            <span class="text-white font-medium">
+              <i class="fas fa-mug-hot mr-2"></i>
+              Morning Coffee
+            </span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden rounded-2xl bg-cover bg-center group cursor-pointer reveal" style="background-image:url('https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=600&q=80')">
+          <div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300 flex items-end p-6">
+            <span class="text-white font-medium">
+              <i class="fas fa-camera mr-2"></i>
+              Street Life, KTM
+            </span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden rounded-2xl bg-cover bg-center group cursor-pointer md:col-span-2 reveal" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80')">
+          <div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300 flex items-end p-6">
+            <span class="text-white font-medium">
+              <i class="fas fa-leaf mr-2"></i>
+              Valley Trails
+            </span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden rounded-2xl bg-cover bg-center group cursor-pointer reveal" style="background-image:url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80')">
+          <div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300 flex items-end p-6">
+            <span class="text-white font-medium">
+              <i class="fas fa-sun mr-2"></i>
+              Golden Hour
+            </span>
+          </div>
+        </div>
+        <div class="relative overflow-hidden rounded-2xl bg-cover bg-center group cursor-pointer reveal" style="background-image:url('https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=600&q=80')">
+          <div class="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-300 flex items-end p-6">
+            <span class="text-white font-medium">
+              <i class="fas fa-map-marker-alt mr-2"></i>
+              Hidden Café
+            </span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── CONTACT ── -->
-  <section id="contact" class="section-alt">
-    <div class="section-inner">
-      <div class="section-header">
-        <span class="section-tag">Let's Connect</span>
-        <h2>Get In Touch</h2>
-        <p class="section-desc">Whether it's a business inquiry, a collaboration, or just a conversation over coffee — I'm always happy to connect.</p>
+  <section id="contact" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="text-center mb-16">
+        <span class="inline-block bg-gradient-to-r from-primary/10 to-secondary/10 text-primary text-sm font-semibold px-4 py-2 rounded-full mb-3 uppercase tracking-wider">Let's Connect</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Get In Touch</h2>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Whether it's a business inquiry, a collaboration, or just a conversation over coffee — I'm always happy to connect.</p>
       </div>
-      <div class="contact-grid">
-        <div class="contact-info">
-          <div class="contact-details">
-            <a href="mailto:abinash@baundeshwor.com.np" class="contact-item">
-              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-              <div><span>Email</span><p>abinash@baundeshwor.com.np</p></div>
+      <div class="grid lg:grid-cols-5 gap-12">
+        <div class="lg:col-span-2 space-y-8 reveal">
+          <div class="space-y-6">
+            <a href="mailto:abinash@baundeshwor.com.np" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-gray-200 shadow-sm hover:shadow-md hover:border-primary/20 transition-all duration-300 group">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-secondary group-hover:text-white transition-all duration-300">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div>
+                <span class="text-xs text-gray-500 uppercase tracking-wider">Email</span>
+                <p class="text-sm font-semibold text-gray-900">abinash@baundeshwor.com.np</p>
+              </div>
             </a>
-            <a href="tel:+97798XXXXXXXX" class="contact-item">
-              <div class="contact-icon"><i class="fas fa-phone"></i></div>
-              <div><span>Phone</span><p>+977 98XX-XXXXXX</p></div>
+            <a href="tel:+97798XXXXXXXX" class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-gray-200 shadow-sm hover:shadow-md hover:border-primary/20 transition-all duration-300 group">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary group-hover:bg-gradient-to-r group-hover:from-primary group-hover:to-secondary group-hover:text-white transition-all duration-300">
+                <i class="fas fa-phone"></i>
+              </div>
+              <div>
+                <span class="text-xs text-gray-500 uppercase tracking-wider">Phone</span>
+                <p class="text-sm font-semibold text-gray-900">+977 98XX-XXXXXX</p>
+              </div>
             </a>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-building"></i></div>
-              <div><span>Company</span><p>Baundeshwor Private Limited</p></div>
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-gray-200 shadow-sm">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                <i class="fas fa-building"></i>
+              </div>
+              <div>
+                <span class="text-xs text-gray-500 uppercase tracking-wider">Company</span>
+                <p class="text-sm font-semibold text-gray-900">Baundeshwor Private Limited</p>
+              </div>
             </div>
-            <div class="contact-item">
-              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div><span>Location</span><p>Kathmandu, Nepal</p></div>
+            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-gray-200 shadow-sm">
+              <div class="w-12 h-12 rounded-xl bg-gradient-to-r from-primary/10 to-secondary/10 flex items-center justify-center text-primary">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div>
+                <span class="text-xs text-gray-500 uppercase tracking-wider">Location</span>
+                <p class="text-sm font-semibold text-gray-900">Kathmandu, Nepal</p>
+              </div>
             </div>
           </div>
-          <div class="contact-socials">
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          <div class="flex gap-3">
+            <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-11 h-11 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Twitter">
+              <i class="fab fa-x-twitter"></i>
+            </a>
           </div>
-          <div class="contact-note">
-            <i class="fas fa-clock"></i>
-            <p>Available Mon–Sat, 9am–6pm NPT. I typically respond within 24 hours.</p>
+          <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6">
+            <i class="fas fa-clock text-blue-600 text-lg mb-2 block"></i>
+            <p class="text-sm text-blue-800">Available Mon–Sat, 9am–6pm NPT. I typically respond within 24 hours.</p>
           </div>
         </div>
-        <form class="contact-form" id="contactForm">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Full Name</label>
-              <input type="text" id="name" placeholder="Your name" required />
+        <div class="lg:col-span-3 reveal">
+          <form class="bg-white rounded-3xl p-8 border border-gray-200 shadow-lg" id="contactForm">
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+              <div class="space-y-2">
+                <label for="name" class="text-sm font-semibold text-gray-700">Full Name</label>
+                <input type="text" id="name" placeholder="Your name" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300" required />
+              </div>
+              <div class="space-y-2">
+                <label for="email" class="text-sm font-semibold text-gray-700">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300" required />
+              </div>
             </div>
-            <div class="form-group">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" placeholder="your@email.com" required />
+            <div class="space-y-2 mb-6">
+              <label for="subject" class="text-sm font-semibold text-gray-700">Subject</label>
+              <select id="subject" class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option>Water Supply Inquiry</option>
+                <option>Business Partnership</option>
+                <option>Photography Collaboration</option>
+                <option>General Inquiry</option>
+              </select>
             </div>
-          </div>
-          <div class="form-group">
-            <label for="subject">Subject</label>
-            <select id="subject" required>
-              <option value="" disabled selected>Select a topic</option>
-              <option>Water Supply Inquiry</option>
-              <option>Business Partnership</option>
-              <option>Photography Collaboration</option>
-              <option>General Inquiry</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" rows="5" placeholder="Tell me more about what you have in mind..." required></textarea>
-          </div>
-          <button type="submit" class="btn-primary btn-full">
-            Send Message <i class="fas fa-paper-plane"></i>
-          </button>
-          <p class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.</p>
-        </form>
+            <div class="space-y-2 mb-8">
+              <label for="message" class="text-sm font-semibold text-gray-700">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me more about what you have in mind..." class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all duration-300 resize-none" required></textarea>
+            </div>
+            <button type="submit" class="w-full bg-gradient-to-r from-primary to-secondary text-white py-3 px-6 rounded-xl font-semibold hover:shadow-lg hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+              Send Message
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <p class="text-center text-green-600 font-medium mt-4 opacity-0 transition-opacity duration-300" id="formSuccess">
+              <i class="fas fa-check-circle mr-2"></i>
+              Message sent! I'll get back to you soon.
+            </p>
+          </form>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- ── FOOTER ── -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="#hero" class="logo">AT<span>.</span></a>
-          <p>Entrepreneur · Water Supplier · Photographer<br />Based in Kathmandu, Nepal</p>
-          <div class="footer-socials">
-            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+  <footer class="bg-gray-50 border-t border-gray-200 py-12">
+    <div class="max-w-7xl mx-auto px-5">
+      <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-8">
+        <div class="lg:col-span-2">
+          <a href="#hero" class="text-xl font-bold text-gray-900 mb-4 inline-block">AT<span class="text-primary">.</span></a>
+          <p class="text-gray-600 mb-6 leading-relaxed">Entrepreneur · Water Supplier · Photographer<br />Based in Kathmandu, Nepal</p>
+          <div class="flex gap-3">
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center text-gray-600 hover:border-primary hover:text-primary hover:-translate-y-1 transition-all duration-300" aria-label="Twitter">
+              <i class="fab fa-x-twitter"></i>
+            </a>
           </div>
         </div>
-        <div class="footer-col">
-          <h4>Navigation</h4>
-          <a href="#about">About</a>
-          <a href="#business">Business</a>
-          <a href="#interests">Interests</a>
-          <a href="#gallery">Gallery</a>
-          <a href="#contact">Contact</a>
+        <div>
+          <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-4">Navigation</h4>
+          <div class="space-y-2">
+            <a href="#about" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">About</a>
+            <a href="#business" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Business</a>
+            <a href="#interests" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Interests</a>
+            <a href="#gallery" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Gallery</a>
+            <a href="#contact" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Contact</a>
+          </div>
         </div>
-        <div class="footer-col">
-          <h4>Business</h4>
-          <a href="#business">Baundeshwor Pvt. Ltd.</a>
-          <a href="#business">Water Supply Services</a>
-          <a href="#contact">Business Inquiry</a>
-          <a href="#contact">Partnerships</a>
+        <div>
+          <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-4">Business</h4>
+          <div class="space-y-2">
+            <a href="#business" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Baundeshwor Pvt. Ltd.</a>
+            <a href="#business" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Water Supply Services</a>
+            <a href="#contact" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Business Inquiry</a>
+            <a href="#contact" class="block text-sm text-gray-600 hover:text-primary transition-colors duration-300">Partnerships</a>
+          </div>
         </div>
-        <div class="footer-col">
-          <h4>Contact</h4>
-          <a href="mailto:abinash@baundeshwor.com.np"><i class="fas fa-envelope"></i> abinash@baundeshwor.com.np</a>
-          <a href="#"><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</a>
+        <div>
+          <h4 class="text-sm font-bold text-gray-900 uppercase tracking-wider mb-4">Contact</h4>
+          <div class="space-y-2">
+            <a href="mailto:abinash@baundeshwor.com.np" class="flex items-center gap-2 text-sm text-gray-600 hover:text-primary transition-colors duration-300">
+              <i class="fas fa-envelope"></i>
+              abinash@baundeshwor.com.np
+            </a>
+            <a href="#" class="flex items-center gap-2 text-sm text-gray-600 hover:text-primary transition-colors duration-300">
+              <i class="fas fa-map-marker-alt"></i>
+              Kathmandu, Nepal
+            </a>
+          </div>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>© 2025 Abinash Tiwari · Baundeshwor Private Limited. All rights reserved.</p>
-        <p>Made with <i class="fas fa-heart" style="color:#6366f1"></i> in Kathmandu</p>
+      <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm text-gray-500">© 2025 Abinash Tiwari · Baundeshwor Private Limited. All rights reserved.</p>
+        <p class="text-sm text-gray-500 flex items-center gap-1">
+          Made with <i class="fas fa-heart text-primary"></i> in Kathmandu
+        </p>
       </div>
     </div>
   </footer>
 
-  <a href="#hero" class="back-to-top" id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+  <a href="#hero" class="fixed bottom-7 right-7 w-12 h-12 rounded-full bg-gradient-to-r from-primary to-secondary text-white flex items-center justify-center shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300 opacity-0 pointer-events-none z-50" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </a>
 
   <script src="script.js"></script>
 </body>
