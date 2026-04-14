@@ -3,25 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abinash Tiwari — Portfolio</title>
+  <title>Abinash Tiwari — Entrepreneur & Lifestyle</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
 
-  <!-- NAV -->
+  <!-- ── NAVBAR ── -->
   <nav id="navbar">
     <div class="nav-container">
       <a href="#hero" class="logo">AT<span>.</span></a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#business">Business</a></li>
+        <li><a href="#interests">Interests</a></li>
+        <li><a href="#gallery">Gallery</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="#contact" class="btn-nav">Hire Me</a></li>
+        <li><a href="#contact" class="btn-nav">Let's Connect</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -29,19 +30,20 @@
     </div>
   </nav>
 
-  <!-- HERO -->
+  <!-- ── HERO ── -->
   <section id="hero">
     <div class="hero-content">
-      <p class="hero-tag">👋 Hello, I'm</p>
+      <div class="hero-badge"><i class="fas fa-droplet"></i> Water · Business · Life</div>
       <h1>Abinash<br /><span>Tiwari</span></h1>
-      <p class="hero-sub">Full Stack Developer based in <strong>Kathmandu, Nepal</strong> — crafting clean, scalable web experiences.</p>
+      <p class="hero-sub">Entrepreneur & Managing Director of <strong>Baundeshwor Private Limited</strong> — delivering clean water across Kathmandu, one drop at a time.</p>
       <div class="hero-btns">
-        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#business" class="btn-primary"><i class="fas fa-building"></i> Our Business</a>
         <a href="#contact" class="btn-outline">Get In Touch</a>
       </div>
       <div class="hero-socials">
-        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
         <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
         <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
       </div>
     </div>
@@ -50,182 +52,299 @@
         <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Abinash Tiwari" />
       </div>
       <div class="blob"></div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="section-header">
-      <span class="section-tag">Who I Am</span>
-      <h2>About Me</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>I'm a passionate Full Stack Developer with 3+ years of experience building modern web applications. I love turning complex problems into simple, beautiful, and intuitive solutions.</p>
-        <p>When I'm not coding, you'll find me exploring the streets of Kathmandu, hiking in the Himalayas, or contributing to open-source projects.</p>
-        <div class="about-stats">
-          <div class="stat"><span>3+</span><p>Years Experience</p></div>
-          <div class="stat"><span>20+</span><p>Projects Done</p></div>
-          <div class="stat"><span>15+</span><p>Happy Clients</p></div>
-        </div>
-        <a href="#" class="btn-primary" download>Download CV <i class="fas fa-download"></i></a>
+      <div class="hero-card card-float-1">
+        <i class="fas fa-droplet"></i>
+        <div><strong>Baundeshwor Pvt. Ltd.</strong><span>Water Supplier, KTM</span></div>
       </div>
-      <div class="about-info">
-        <div class="info-card">
-          <div class="info-row"><i class="fas fa-user"></i><div><span>Name</span><p>Abinash Tiwari</p></div></div>
-          <div class="info-row"><i class="fas fa-map-marker-alt"></i><div><span>Location</span><p>Kathmandu, Nepal</p></div></div>
-          <div class="info-row"><i class="fas fa-envelope"></i><div><span>Email</span><p>abinash@example.com</p></div></div>
-          <div class="info-row"><i class="fas fa-phone"></i><div><span>Phone</span><p>+977 98XXXXXXXX</p></div></div>
-          <div class="info-row"><i class="fas fa-briefcase"></i><div><span>Availability</span><p class="available">Open to Work</p></div></div>
-        </div>
+      <div class="hero-card card-float-2">
+        <i class="fas fa-camera"></i>
+        <div><strong>Photography</strong><span>Capturing Nepal</span></div>
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="section-header">
-      <span class="section-tag">What I Know</span>
-      <h2>Skills & Tools</h2>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card"><i class="fab fa-html5"></i><p>HTML5</p></div>
-      <div class="skill-card"><i class="fab fa-css3-alt"></i><p>CSS3</p></div>
-      <div class="skill-card"><i class="fab fa-js"></i><p>JavaScript</p></div>
-      <div class="skill-card"><i class="fab fa-react"></i><p>React</p></div>
-      <div class="skill-card"><i class="fab fa-node-js"></i><p>Node.js</p></div>
-      <div class="skill-card"><i class="fab fa-python"></i><p>Python</p></div>
-      <div class="skill-card"><i class="fas fa-database"></i><p>MongoDB</p></div>
-      <div class="skill-card"><i class="fab fa-git-alt"></i><p>Git</p></div>
-      <div class="skill-card"><i class="fab fa-docker"></i><p>Docker</p></div>
-      <div class="skill-card"><i class="fab fa-aws"></i><p>AWS</p></div>
-      <div class="skill-card"><i class="fab fa-figma"></i><p>Figma</p></div>
-      <div class="skill-card"><i class="fas fa-terminal"></i><p>Linux</p></div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="section-header">
-      <span class="section-tag">My Work</span>
-      <h2>Featured Projects</h2>
-    </div>
-    <div class="projects-grid">
-      <div class="project-card">
-        <div class="project-img" style="background: linear-gradient(135deg,#6366f1,#8b5cf6)">
-          <i class="fas fa-shopping-cart"></i>
-        </div>
-        <div class="project-body">
-          <h3>ShopNepal</h3>
-          <p>A full-stack e-commerce platform with payment integration, real-time inventory, and admin dashboard.</p>
-          <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
-          <div class="project-links">
-            <a href="#"><i class="fab fa-github"></i> Code</a>
-            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section-alt">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2>About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm Abinash Tiwari — an entrepreneur, nature lover, and storyteller based in the heart of Kathmandu. I believe that business should serve people, and that's exactly what drives me every day.</p>
+          <p>As the Managing Director of <strong>Baundeshwor Private Limited</strong>, I've built a water supply company that thousands of Kathmandu households and businesses rely on. Clean water isn't just a product — it's a responsibility I take seriously.</p>
+          <p>Beyond the boardroom, you'll find me behind a camera lens, sipping coffee at a hidden café in Thamel, or trekking through the hills surrounding the valley.</p>
+          <div class="about-stats">
+            <div class="stat"><span>5+</span><p>Years in Business</p></div>
+            <div class="stat"><span>1K+</span><p>Clients Served</p></div>
+            <div class="stat"><span>KTM</span><p>Based & Proud</p></div>
           </div>
+          <a href="#contact" class="btn-primary">Work With Me <i class="fas fa-arrow-right"></i></a>
         </div>
-      </div>
-      <div class="project-card">
-        <div class="project-img" style="background: linear-gradient(135deg,#3b82f6,#6366f1)">
-          <i class="fas fa-tasks"></i>
-        </div>
-        <div class="project-body">
-          <h3>TaskFlow</h3>
-          <p>A collaborative project management tool with drag-and-drop boards, team chat, and analytics.</p>
-          <div class="project-tags"><span>React</span><span>Socket.io</span><span>PostgreSQL</span></div>
-          <div class="project-links">
-            <a href="#"><i class="fab fa-github"></i> Code</a>
-            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
-          </div>
-        </div>
-      </div>
-      <div class="project-card">
-        <div class="project-img" style="background: linear-gradient(135deg,#8b5cf6,#a855f7)">
-          <i class="fas fa-cloud-sun"></i>
-        </div>
-        <div class="project-body">
-          <h3>WeatherKTM</h3>
-          <p>A beautiful weather dashboard for Nepal cities with 7-day forecasts and interactive maps.</p>
-          <div class="project-tags"><span>JavaScript</span><span>OpenWeather API</span><span>CSS3</span></div>
-          <div class="project-links">
-            <a href="#"><i class="fab fa-github"></i> Code</a>
-            <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+        <div class="about-info">
+          <div class="info-card">
+            <div class="info-row">
+              <div class="info-icon"><i class="fas fa-user"></i></div>
+              <div><span>Full Name</span><p>Abinash Tiwari</p></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><span>Location</span><p>Kathmandu, Nepal</p></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="fas fa-building"></i></div>
+              <div><span>Company</span><p>Baundeshwor Private Limited</p></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="fas fa-briefcase"></i></div>
+              <div><span>Role</span><p>Managing Director</p></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="fas fa-envelope"></i></div>
+              <div><span>Email</span><p>abinash@baundeshwor.com.np</p></div>
+            </div>
+            <div class="info-row">
+              <div class="info-icon"><i class="fas fa-heart"></i></div>
+              <div><span>Passions</span><p>Photography · Travel · Cafés</p></div>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
+  <!-- ── BUSINESS ── -->
+  <section id="business">
     <div class="section-header">
-      <span class="section-tag">Let's Talk</span>
-      <h2>Get In Touch</h2>
+      <span class="section-tag">What We Do</span>
+      <h2>Baundeshwor Private Limited</h2>
+      <p class="section-desc">A trusted name in clean water supply across the Kathmandu Valley — serving homes, offices, restaurants, and institutions since 2019.</p>
     </div>
-    <div class="contact-grid">
-      <div class="contact-info">
-        <h3>Let's work together</h3>
-        <p>Have a project in mind or just want to say hi? My inbox is always open. I'll get back to you within 24 hours.</p>
-        <div class="contact-details">
-          <a href="mailto:abinash@example.com" class="contact-item">
-            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
-            <div><span>Email</span><p>abinash@example.com</p></div>
-          </a>
-          <a href="tel:+97798XXXXXXXX" class="contact-item">
-            <div class="contact-icon"><i class="fas fa-phone"></i></div>
-            <div><span>Phone</span><p>+977 98XXXXXXXX</p></div>
-          </a>
-          <div class="contact-item">
-            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-            <div><span>Location</span><p>Kathmandu, Nepal</p></div>
-          </div>
-        </div>
-        <div class="contact-socials">
-          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+
+    <div class="business-hero-card">
+      <div class="biz-logo-wrap">
+        <div class="biz-logo"><i class="fas fa-droplet"></i></div>
+        <div>
+          <h3>Baundeshwor Private Limited</h3>
+          <p>Water Supplier · Kathmandu Valley</p>
         </div>
       </div>
-      <form class="contact-form" id="contactForm">
-        <div class="form-row">
+      <p class="biz-desc">We supply purified, mineral, and tanker water to residential complexes, commercial buildings, hotels, and construction sites across Kathmandu. Our commitment is simple — clean water, on time, every time.</p>
+      <div class="biz-stats">
+        <div class="biz-stat"><i class="fas fa-tint"></i><strong>1,000+</strong><span>Active Clients</span></div>
+        <div class="biz-stat"><i class="fas fa-truck"></i><strong>Daily</strong><span>Deliveries</span></div>
+        <div class="biz-stat"><i class="fas fa-map-marked-alt"></i><strong>KTM Wide</strong><span>Coverage</span></div>
+        <div class="biz-stat"><i class="fas fa-award"></i><strong>5+ Yrs</strong><span>In Operation</span></div>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-home"></i></div>
+        <h3>Residential Supply</h3>
+        <p>Regular water delivery to apartments, houses, and housing complexes across Kathmandu with flexible scheduling.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-building"></i></div>
+        <h3>Commercial Supply</h3>
+        <p>Bulk water solutions for offices, restaurants, hotels, and commercial establishments with priority service.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-hard-hat"></i></div>
+        <h3>Construction Sites</h3>
+        <p>High-volume tanker water supply for construction projects, ensuring uninterrupted operations.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-flask"></i></div>
+        <h3>Purified Water</h3>
+        <p>Filtered and purified drinking water delivered in sealed containers — safe, clean, and certified.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── INTERESTS ── -->
+  <section id="interests" class="section-alt">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Beyond Business</span>
+        <h2>What I Love</h2>
+        <p class="section-desc">Life is more than spreadsheets and supply chains. Here's what keeps me inspired.</p>
+      </div>
+      <div class="interests-grid">
+        <div class="interest-card interest-photo">
+          <div class="interest-overlay">
+            <div class="interest-icon"><i class="fas fa-camera"></i></div>
+            <h3>Photography</h3>
+            <p>Capturing the raw beauty of Nepal — from misty mountain mornings to the golden light of Kathmandu's ancient temples and busy streets.</p>
+          </div>
+        </div>
+        <div class="interest-card interest-travel">
+          <div class="interest-overlay">
+            <div class="interest-icon"><i class="fas fa-mountain"></i></div>
+            <h3>Travelling</h3>
+            <p>Exploring Nepal's hidden trails, remote villages, and breathtaking landscapes. Every journey is a new story waiting to be told.</p>
+          </div>
+        </div>
+        <div class="interest-card interest-cafe">
+          <div class="interest-overlay">
+            <div class="interest-icon"><i class="fas fa-mug-hot"></i></div>
+            <h3>Café Culture</h3>
+            <p>Discovering Kathmandu's thriving café scene — from cozy corners in Thamel to rooftop spots with Himalayan views and great coffee.</p>
+          </div>
+        </div>
+        <div class="interest-card interest-nature">
+          <div class="interest-overlay">
+            <div class="interest-icon"><i class="fas fa-leaf"></i></div>
+            <h3>Natural Beauty</h3>
+            <p>Finding peace in Nepal's forests, rivers, and valleys. Nature is the best reset — and Nepal has it in abundance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section id="gallery">
+    <div class="section-header">
+      <span class="section-tag">Through My Lens</span>
+      <h2>Photo Gallery</h2>
+      <p class="section-desc">A glimpse into the world as I see it — Nepal's beauty, one frame at a time.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item g-tall" style="background-image:url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=600&q=80')">
+        <div class="gallery-overlay"><span><i class="fas fa-mountain"></i> Himalayan View</span></div>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80')">
+        <div class="gallery-overlay"><span><i class="fas fa-mug-hot"></i> Morning Coffee</span></div>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1605640840605-14ac1855827b?w=600&q=80')">
+        <div class="gallery-overlay"><span><i class="fas fa-camera"></i> Street Life, KTM</span></div>
+      </div>
+      <div class="gallery-item g-wide" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80')">
+        <div class="gallery-overlay"><span><i class="fas fa-leaf"></i> Valley Trails</span></div>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1501854140801-50d01698950b?w=600&q=80')">
+        <div class="gallery-overlay"><span><i class="fas fa-sun"></i> Golden Hour</span></div>
+      </div>
+      <div class="gallery-item" style="background-image:url('https://images.unsplash.com/photo-1519904981063-b0cf448d479e?w=600&q=80')">
+        <div class="gallery-overlay"><span><i class="fas fa-map-marker-alt"></i> Hidden Café</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section-alt">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Let's Connect</span>
+        <h2>Get In Touch</h2>
+        <p class="section-desc">Whether it's a business inquiry, a collaboration, or just a conversation over coffee — I'm always happy to connect.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-details">
+            <a href="mailto:abinash@baundeshwor.com.np" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div><span>Email</span><p>abinash@baundeshwor.com.np</p></div>
+            </a>
+            <a href="tel:+97798XXXXXXXX" class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div><span>Phone</span><p>+977 98XX-XXXXXX</p></div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-building"></i></div>
+              <div><span>Company</span><p>Baundeshwor Private Limited</p></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><span>Location</span><p>Kathmandu, Nepal</p></div>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+          <div class="contact-note">
+            <i class="fas fa-clock"></i>
+            <p>Available Mon–Sat, 9am–6pm NPT. I typically respond within 24 hours.</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="your@email.com" required />
+            </div>
+          </div>
           <div class="form-group">
-            <label for="name">Full Name</label>
-            <input type="text" id="name" placeholder="John Doe" required />
+            <label for="subject">Subject</label>
+            <select id="subject" required>
+              <option value="" disabled selected>Select a topic</option>
+              <option>Water Supply Inquiry</option>
+              <option>Business Partnership</option>
+              <option>Photography Collaboration</option>
+              <option>General Inquiry</option>
+            </select>
           </div>
           <div class="form-group">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" placeholder="john@example.com" required />
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me more about what you have in mind..." required></textarea>
           </div>
-        </div>
-        <div class="form-group">
-          <label for="subject">Subject</label>
-          <input type="text" id="subject" placeholder="Project Inquiry" required />
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
-        </div>
-        <button type="submit" class="btn-primary btn-full">
-          Send Message <i class="fas fa-paper-plane"></i>
-        </button>
-        <p class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.</p>
-      </form>
+          <button type="submit" class="btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <p class="form-success" id="formSuccess"><i class="fas fa-check-circle"></i> Message sent! I'll get back to you soon.</p>
+        </form>
+      </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ── FOOTER ── -->
   <footer>
     <div class="footer-inner">
-      <a href="#hero" class="logo">AT<span>.</span></a>
-      <p>Designed & Built by <strong>Abinash Tiwari</strong> · Kathmandu, Nepal</p>
-      <div class="footer-links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">AT<span>.</span></a>
+          <p>Entrepreneur · Water Supplier · Photographer<br />Based in Kathmandu, Nepal</p>
+          <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="#about">About</a>
+          <a href="#business">Business</a>
+          <a href="#interests">Interests</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Business</h4>
+          <a href="#business">Baundeshwor Pvt. Ltd.</a>
+          <a href="#business">Water Supply Services</a>
+          <a href="#contact">Business Inquiry</a>
+          <a href="#contact">Partnerships</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:abinash@baundeshwor.com.np"><i class="fas fa-envelope"></i> abinash@baundeshwor.com.np</a>
+          <a href="#"><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</a>
+        </div>
       </div>
-      <p class="footer-copy">© 2025 Abinash Tiwari. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>© 2025 Abinash Tiwari · Baundeshwor Private Limited. All rights reserved.</p>
+        <p>Made with <i class="fas fa-heart" style="color:#6366f1"></i> in Kathmandu</p>
+      </div>
     </div>
   </footer>
 
